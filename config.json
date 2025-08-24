@@ -1,0 +1,22 @@
+{
+  "updates": [
+    "Sagar Salunke appointed as NSUI Maharashtra President.",
+    "New campaign: Vote Chori Hatao, Democracy Bachao."
+  ],
+  "leaders": [
+    {
+      "name": "Sagar Salunke",
+      "role": "President",
+      "photo": "https://via.placeholder.com/150"
+    },
+    {
+      "name": "Shivraj More",
+      "role": "Youth Congress Leader",
+      "photo": "https://via.placeholder.com/150"
+    }
+  ],
+  "campaigns": [
+    "Vote Chori Hatao, Democracy Bachao",
+    "Campus Representation Expansion Drive"
+  ]
+}
